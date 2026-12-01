@@ -164,7 +164,7 @@ svg.ch{width:100%;height:auto;max-height:240px;display:block}
 <script>
 // ───────── yardımcılar ─────────
 const TR='tr-TR';
-const APP_VER='1.7';   // ← her güncellemede artır ve version.json'u aynı yap
+const APP_VER='1.8';   // ← her güncellemede artır ve version.json'u aynı yap
 const $=s=>document.querySelector(s);
 const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
 const addD=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
@@ -414,6 +414,7 @@ pages.home=()=>{
     <div class="dt"><div style="font-size:17px">${now.toLocaleDateString(TR,{day:'numeric',month:'long',year:'numeric'})}</div><div>${now.toLocaleDateString(TR,{weekday:'long'})}</div></div></div>
   <div class="sum">
     <div class="card" onclick="go('health')"><div class="e">❤️</div><div class="n">Sağlık</div><div class="v" style="color:var(--g)">% ${hs}</div><div class="mu">Hedef: %100</div><div class="bar"><i style="width:${hs}%;background:var(--g)"></i></div></div>
+    <div class="card" onclick="location.href='messenger.html'"><div class="e">💬</div><div class="n">Mesajlaşma</div><div class="mu">VİTANEX Messenger</div></div>
     <div class="card" onclick="go('finance')"><div class="e">💰</div><div class="n">Finans</div><div class="v" style="color:${net<0?'var(--r)':'var(--p)'};font-size:16.5px">${money(net,0)}</div><div class="mu">Bu Ay (net)</div><div class="bar"><i style="width:${inc?clamp(net/inc*100,0,100):0}%;background:var(--a)"></i></div></div>
     <div class="card" onclick="go('tasks')"><div class="e">✅</div><div class="n">Görev</div><div class="v" style="color:var(--o)">${done} / ${tt.length}</div><div class="mu">Tamamlandı</div><div class="bar"><i style="width:${tt.length?done/tt.length*100:0}%;background:var(--o)"></i></div></div>
   </div>
