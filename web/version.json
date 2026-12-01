@@ -1,7 +1,6 @@
 {
- "v": "1.7",
- "notes": [
-  "👣 Yürüme sayar: ekran kilitliyken atılan adımlar iPhone Sağlık'tan alınır",
-  "🔔 Yeni sürüm çıkınca uygulama haber verir"
- ]
+  "v": "1.8",
+  "notes": [
+    "💬 VİTANEX Messenger Beta eklendi"
+  ]
 }
